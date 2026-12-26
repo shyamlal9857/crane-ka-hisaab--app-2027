@@ -4,12 +4,18 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "vite build"
+    "build": "vite build",
+    "android:add": "cap add android",
+    "android:sync": "cap sync android"
   },
   "dependencies": {
     "@vitejs/plugin-react": "*",
+    "@capacitor/core": "*",
     "vite": "*",
     "react": "*",
     "react-dom": "*"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "*"
   }
 }
